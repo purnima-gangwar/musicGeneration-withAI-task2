@@ -33,5 +33,4 @@ Open output/ai_music.mid in MuseScore or play ai_music.wav using any media playe
 
 ## Output 
 AI-generated original music in MIDI & WAV format.
-
- ##  Thank you!
+##  Thank you!
